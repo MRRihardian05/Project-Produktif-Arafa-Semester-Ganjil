@@ -1,0 +1,114 @@
+//  Soal 1 //
+ try {
+  for (let a = 1; a <= 50; a++) {
+            console.log (a)
+        }
+      } catch(error) {
+        alert("Error " + error.message)
+      } finally {
+        alert("SUDAH")
+      }
+ 
+
+        // Soal 2 //
+        try {
+          let b = 1
+        while (b<=50) {
+          if (b % 3 == 0) {
+            console.log (b)
+          }
+          b++;
+        }
+      } catch(error) {
+        alert("Error " + error.message)
+      } finally {
+        alert ("SUDAH")
+      }
+        
+
+        // Soal 3 //
+        try{
+          let c = 1
+        while (c <= 50) {
+          if (c % 2 == 0) {
+            console.log (c)
+          }
+          c++;
+        }
+      } catch (error) {
+        alert("Error " + error.message)
+      } finally {
+        alert("SUDAH")
+      }
+        
+
+        // Soal 4 //
+        try { 
+          let d = 1
+        while (d <= 50) {
+          if (d %2 == 0) {
+            console.log (d + " Genap")
+          } else {
+            console.log (d + (" Ganjil"))
+          }
+          d++;
+        }
+      } catch (error) {
+        alert("Error " + error.message)
+      } finally {
+        alert("SUDAH")
+      }
+       
+
+        // Soal 5 //
+        try {
+          let total = 0
+      let angka = Number(prompt("Masukkan angka ke-1"))
+
+      let terbesar = angka
+      let terkecil = angka
+      
+      total = angka 
+
+      for (i = 1; i <= 20; i++) {
+        angka = Number(prompt("Masukkan angka ke-" + i))
+
+        total = total + angka
+
+        if (angka > terbesar) {
+          terbesar = angka
+        }
+
+        if (angka < terkecil) {
+          terkecil = angka
+        }
+      }
+      let rata = total / 20
+
+      window.alert ("Bilangan Terbesar : " + terbesar)
+       window.alert ("Bilangan Terkecil : " + terkecil)
+        window.alert ("Rata-Rata : " + rata)
+      } catch (error) {
+        alert("Error " + error.message)
+      } finally {
+        alert("SUDAH")
+      }
+      
+      try {function kabisat () {
+  for (let tahun = 1600; tahun <= 2024; tahun++) {
+    if (tahun % 400 == 0) {
+        console.log(tahun + " tahun kabisat");
+    } else if (tahun % 100 == 0) {
+        console.log(tahun + " tahun kabisat");
+    } else if (tahun % 4 == 0) {
+        console.log(tahun + " tahun kabisat");
+    } else {
+        console.log(tahun + " bukan tahun kabisat");
+    }
+  }
+} kabisat ()
+} catch {
+  alert("Error " + error.message)
+} finally {
+  alert("DONE.")
+}
