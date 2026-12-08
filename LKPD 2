@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Case</title>
+    <style>
+        .h1 {text-align: center;
+        font-family: Arial, Helvetica, sans-serif;}
+        .p {text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+        .body {background-color: lightblue;}
+    </style>
+</head>
+<body>
+    <h1>Study Case 1-5</h1>
+    <p>(Check Console)</p>
+
+     <script>
+        try {
+        let nama = prompt ("Masukkan Nama") //Input//
+        let gajipokok = Number (prompt ("Masukkan Gaji Pokok")) // Input //
+        let tunjangan = gajipokok * 0.2 //proses//
+        let pajak = gajipokok * 0.15 //proses//
+        let gajibersih = (gajipokok - pajak) + tunjangan //proses//
+
+        alert ("==========Gaji Karyawan==========" +"\n"+
+            "Nama Karyawan : " + nama + "\n" +
+            "Gaji Pokok Karyawan : " + gajipokok + "\n" +
+            "Tunjangan Karyawan : " + tunjangan + "\n" +
+            "Pajak Karyawan : " + pajak + "\n" +
+            "Gaji Bersih Karyawan : " + gajibersih + "\n"
+        )
+    }catch(error) {
+    alert("Something friggin wrong blud 🥶 " + error.message)
+}finally {
+    alert("Oke udh boss")
+}
+    </script>
+
+<!-- LPKD 2 NOMOR 2 -->
+
+
+    <script>
+        try {
+        let jumlahdetik = Number (prompt("Masukkan Total Detik"))
+        let jam = Math.floor (jumlahdetik / 3600)
+        let sisadetikjam = jumlahdetik % 3600
+        let menit = Math.floor (jumlahdetik / 60)
+        let sisadetikmenit = sisadetikjam % 60
+        
+        alert ("=====Hitung Konversi Waktu=====" + "\n" +
+        "Jam : " + jam + "\n" +
+        "Menit : " + menit + "\n" +
+        "Detik : " + sisadetikmenit + "\n"
+    )
+} catch(error) {
+    alert ("Something Wrong! " + error.message)
+} finally {
+    alert("Okay done!")
+}
+    </script>
+
+
+</body>
+</html>
