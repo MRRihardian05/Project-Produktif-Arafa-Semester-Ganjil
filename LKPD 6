@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKPD</title>
+</head>
+<body>
+    <script>
+        try { 
+             let jumlahJuara = 0
+ 
+for (let a = 1; a <= 3; a++) {
+    console.log ("Siswa ke- " + a)
+
+    let mtk = Number(prompt("Masukkan Nilai MTK"))
+    let indo = Number(prompt("Masukkan Nilai Indonesia"))
+    let inggris =Number(prompt("Masukkan Nilai Inggris"))
+    let dpk = Number(prompt("Masukkan Nilai DPK"))
+    let pai =  Number(prompt("Masukkan Nilai Agama"))
+
+    let kehadiran = Number(prompt("Masukkan % Kehadiran"))
+
+    let total = mtk + indo + inggris + dpk + pai
+
+    if (total >= 475 && kehadiran == 100) {
+        console.log("Siswa ke- " + a + " Adalah Juara Kelas!")
+        jumlahJuara++;
+    } else {
+        console.log("Siswa ke- " + a + " Bukan Juara Kelas")
+    }
+} console.log ("Jumlah Siswa yang menjadi juara adalah : " + jumlahJuara)
+    } catch (error) {
+        alert("Error " + error.message)
+      } finally {
+        alert("SUDAH")
+      }
+      
+    </script>
+
+    <script>
+        try {
+            let vip = Number(prompt("Tiket VIP terjual:"));
+let eksekutif = Number(prompt("Tiket Eksekutif terjual:"));
+let ekonomi = Number(prompt("Tiket Ekonomi terjual:"));
+
+let untungVIP;
+let untungEksekutif;
+let untungEkonomi;
+
+
+if (vip >= 35) {
+    untungVIP = vip * 0.25;
+} else if (vip >= 20) {
+    untungVIP = vip * 0.15;
+} else {
+    untungVIP = vip * 0.05;
+}
+
+if (eksekutif >= 40) {
+    untungEksekutif = eksekutif * 0.20;
+} else if (eksekutif >= 20) {
+    untungEksekutif = eksekutif * 0.10;
+} else {
+    untungEksekutif = eksekutif * 0.02;
+}
+
+untungEkonomi = ekonomi * 0.07;
+
+let total = untungVIP + untungEksekutif + untungEkonomi;
+let totalTiket = vip + eksekutif + ekonomi;
+
+window.alert("Keuntungan VIP: " + untungVIP);
+window.alert("Keuntungan Eksekutif: " + untungEksekutif);
+window.alert("Keuntungan Ekonomi: " + untungEkonomi);
+window.alert("Total tiket: " + totalTiket);
+window.alert("Total keuntungan: " + total);
+} catch (error) {
+        alert("Error " + error.message)
+      } finally {
+        alert("SUDAH")
+      }
+
+    </script>
+    
+</body>
+</html>
