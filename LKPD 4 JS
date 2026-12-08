@@ -29,3 +29,67 @@ function carinilai() {
 } finally {
     alert("Selesai!")
 }
+
+        try {
+ let kode = prompt("Masukkan Kode Pegawai")
+
+ let golongan = kode.substring(0, 1)
+ let tanggal = kode.substring (1, 3)
+ let bulan = kode.substring (3,5)
+ let tahun = kode.substring (5, 9)
+ let nomor = kode.substring(9, 11)
+
+ let namaBulan 
+ switch (bulan) {
+    case "01" : namaBulan = "Januari"; break;
+     case "02" : namaBulan = "Februari"; break;
+      case "03" : namaBulan = "Maret"; break;
+       case "04" : namaBulan = "April"; break;
+        case "05" : namaBulan = "Mei"; break;
+         case "06" : namaBulan = "Juni"; break;
+          case "07" : namaBulan = "Juli"; break;
+           case "08" : namaBulan = "Agustus"; break;
+            case "09" : namaBulan = "September"; break;
+             case "10" : namaBulan = "Oktober"; break;
+              case "11" : namaBulan = "November"; break;
+               case "12" : namaBulan = "Desember"; break;
+               default : namaBulan = "Bulan Tidak Valid"
+ }
+
+    window.alert ("Golongan : " + golongan)
+    window.alert ("Tanggal : " + tanggal +  namaBulan +  tahun)
+    window.alert ("Nomer Urut : " + nomor)
+} catch (error){
+    alert("Error! " + error.message)
+} finally {
+    alert("Oke sudah")
+}
+        try{
+        let waktu = "02:57:11"
+        let bagian = waktu.split(":")
+        let jam = parseInt(bagian[0])
+        let menit = parseInt(bagian[1])
+        let detik = parseInt(bagian[2])
+
+        detik++;
+        if (detik == 60) {
+            detik = 0
+            menit++;
+        } if (menit == 60) {
+            menit = 0
+            jam++;
+        } if (jam == 24) {
+            jam = 0
+        }
+
+        let hasil =
+    String(jam).padStart(2, "0") + ":" +
+    String(menit).padStart(2, "0") + ":" +
+    String(detik).padStart(2, "0");
+
+console.log("Waktu setelah ditambah 1 detik:", hasil);
+} catch (error) {
+    alert("Error " + error.message)
+}finally {
+    alert("Oke sudah")
+}
