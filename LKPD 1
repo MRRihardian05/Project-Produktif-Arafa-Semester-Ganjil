@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- LKPD 1 -->
+    <script>
+
+        // SOAL 1
+
+        try {
+            let gelas1 = "Hijau"
+            let gelas2 = "merah"
+
+            alert("Sebelum pertukaran : ")
+            alert("Gelas 1 warna " + gelas1)
+            alert("Gelas 2 warna " + gelas2)
+
+            let temp = gelas1
+            gelas1 = gelas2
+            gelas2 = temp
+
+            alert("Setelah ditukar : ")
+            alert("Gelas 1 : " + gelas1)
+            alert("Gelas 2 : " + gelas2)
+        } catch (error){
+            alert("Ada kesalahan woi" + error)
+        } finally {
+            alert ("Oke berhasil, selamat menikmati")
+        }
+
+        // SOAL 2
+
+        try {
+            let a = 8
+            let b = 7
+            let c = 17
+            let tertinggi = 0
+
+            if (a > b && a > c) {
+                tertinggi = a
+            } else if (a < b && b > c) {
+                tertinggi = b
+            } else if (c > a && c > b) {
+                tertinggi = c
+            }
+
+            alert("Variabel tertinggi dari ketiganya adalah : " + tertinggi)
+        } catch (error) {
+            alert("Error, " + error.message)
+        } finally {
+            alert("Selamat Menikmati")
+        }
+
+        // SOAL 3
+        try {
+            let first = Number(prompt("Masukkan 1"))
+            let second = Number(prompt("Masukkan 2"))
+            let third = Number(prompt("Masukkan 3"))
+            let highest = 0
+
+            if (first > second && first > third) {
+                highest = first
+            } else if (second > first && second > third) {
+                highest = second
+            } else if (third > first && third > second) {
+                highest = third
+            } else {
+                highest = error.message
+            }
+                
+            alert("Yang paling tinggi dari  : \n" + first + " " + second + " " + third + " "  
+            + ("Adalah : " + highest)
+            )
+
+        } catch (error) {
+            alert ("Maaf, " + error.message)
+        } finally {
+            alert ("Oke Sudah")
+        }
+    </script>
+
+</body>
+</html>
