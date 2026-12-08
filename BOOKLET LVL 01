@@ -1,0 +1,23 @@
+let waktu = 11.47
+let nama = "Arafa"
+let nis = 12611500
+let rombel = "PPLG"
+let jenisLaptop = "Acer"
+let jaminan = "BKP"
+
+
+if (waktu >= 8.00 && waktu <= 15.00) {
+   if ((nama = "Arafa") && (nis >= 12611100 && nis <= 12611999) && (rombel = "PPLG") && (jenisLaptop = "Acer")) {
+    if ((jaminan = "BKP") || (jaminan = "kartuPelajar")) {
+        console.log ("Selamat menikmati peminjaman")
+    } else {
+        console.log ("Gagal, Jaminan tidak ada")
+    }
+
+   } else { 
+    console.log ("Gagal, Biodata kurang lengkap")
+ }
+
+} else {
+    console.log ("Gagal, diluar waktu/jam pelajaran")
+}
