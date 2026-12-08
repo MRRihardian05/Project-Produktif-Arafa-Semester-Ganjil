@@ -1,0 +1,31 @@
+try {
+let pai = 70
+let mtk = 82
+let dpk = 77
+let rata = (pai + mtk + dpk) / 3
+
+function carinilai() {
+    let rank = ""
+    if (rata >=80 && rata <= 100) {
+        rank ="A"
+    }  else  if (rata >=75 && rata < 80) {
+        rank = "B"
+    }  else  if (rata >= 65 && rata <75) {
+        rank = "C"
+    } else if (rata >=45 && rata < 65) {
+        rank = "D"
+    } else if (rata >= 0 && rata < 45) {
+        rank = "E"
+    } else {
+        rank = "K"
+    }
+
+    console.log ("Nilai anda adalah  : " + rata.toFixed(2))
+    console.log ("Rank anda adalah : " + rank)
+    return rata;
+} carinilai()
+} catch (error) {
+    alert("Oops!, " + error.message)
+} finally {
+    alert("Selesai!")
+}
